@@ -94,6 +94,7 @@ _Tools useful for developing in Gno._
 - [gnoscope](https://github.com/gnoverse/gnoscope) - A fast, minimal block explorer with realm dependency graphs and usage tracking.
 - [gnopm](https://github.com/moul/gnopm) - A package manager for workspaces: a package's version lives in its gnomod.toml rather than in its directory name, so a bump is a one-line diff instead of a copied directory.
 - [gnoreplay](https://gnoreplay.zxq.co/) - Replays the whole gnoland-1 history against every push and PR of a tracked branch, flagging changes that would alter the outcome or gas of past transactions.
+- [soup](https://github.com/jakalijey/soup) - A message safety check a realm calls before storing a message: is it toxic, does it leak a secret (password, seed words, private key, IBAN), and what is its tone. [realm](https://onyx.testnets.gno.land/r/g1g4q9qpw3rnz5vrvxn2pdltyd0k99jgj3qg8a6a/soup/v2).
 
 ## Tutorials, Presentations, Resources
 
