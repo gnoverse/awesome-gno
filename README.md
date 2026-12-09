@@ -120,6 +120,7 @@ _Collections of gno packages providing generic functionality which developers ca
 
 - [daokit](https://github.com/samouraiworld/gnodaokit) - Create DAOs that can mirror real-world organizations.
 - [gnit](https://github.com/gnoverse/gnit) - A composable Git protocol package that lets any realm act as a Git repository.
+- [immaculate-sdk-agent-builder](https://github.com/PossumXI/immaculate-sdk-agent-builder) - An agent SDK and fluent builder where policies and warrants decide what an agent may do, and each decision leaves an RFC 6962 Merkle evidence receipt anchored on-chain.
 
 ## Socials
 
