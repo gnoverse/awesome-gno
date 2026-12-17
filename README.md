@@ -94,6 +94,7 @@ _Tools useful for developing in Gno._
 - [gnoscope](https://github.com/gnoverse/gnoscope) - A fast, minimal block explorer with realm dependency graphs and usage tracking.
 - [gnopm](https://github.com/moul/gnopm) - A package manager for workspaces: a package's version lives in its gnomod.toml rather than in its directory name, so a bump is a one-line diff instead of a copied directory.
 - [gnoreplay](https://gnoreplay.zxq.co/) - Replays the whole gnoland-1 history against every push and PR of a tracked branch, flagging changes that would alter the outcome or gas of past transactions.
+- [Footfall](https://github.com/lavinialencar/footfall) - Usage analytics for realms: monthly active wallets, week-1 retention and how much of the traffic comes from outside the team, in snapshots anyone can recompute. [realm](https://gno.land/r/g1gd6lz8u324jgrpaax3tghg07qqlyfjn0kfjhdt/footfall/v5).
 
 ## Tutorials, Presentations, Resources
 
