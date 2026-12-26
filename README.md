@@ -94,6 +94,7 @@ _Tools useful for developing in Gno._
 - [gnoscope](https://github.com/gnoverse/gnoscope) - A fast, minimal block explorer with realm dependency graphs and usage tracking.
 - [gnopm](https://github.com/moul/gnopm) - A package manager for workspaces: a package's version lives in its gnomod.toml rather than in its directory name, so a bump is a one-line diff instead of a copied directory.
 - [gnoreplay](https://gnoreplay.zxq.co/) - Replays the whole gnoland-1 history against every push and PR of a tracked branch, flagging changes that would alter the outcome or gas of past transactions.
+- [setup-gno](https://github.com/Jonas-Augustinus-Linus/setup-gno) - A GitHub Action that installs a checksum-verified toolchain and shows lint and test errors as annotations.
 
 ## Tutorials, Presentations, Resources
 
